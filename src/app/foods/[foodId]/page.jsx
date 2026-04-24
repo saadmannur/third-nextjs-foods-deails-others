@@ -43,7 +43,7 @@ const FoodDetails = async ({ params }) => {
                     <h3 className='text-center text-gray-500'><small>Category: {category}</small></h3>
                 </div>
                 <h2 className='font-bold text-3xl'>{dish_name}</h2>
-                <h3 className='text-3xl font-bold'>Price: {price}</h3>
+                <h3 className='text-3xl font-bold'>Price: {price}tk.</h3>
                 <small><h3 className='flex items-center text-lg gap-9'>Rating: <span className='flex text-lg items-center gap-1'><Star /> <span className=' font-semibold'>{rating}</span></span></h3></small>
                 <div className='flex justify-center items-center py-4 gap-10'>
                     <button className='btn btn-success'>Buy Now</button>
@@ -61,7 +61,7 @@ const FoodDetails = async ({ params }) => {
                     <p className='text-gray-500 mt-2'>{origin_and_popularity}</p>
                 </div>
                 <div className='space-y-2'>
-                    <h3 className='text-xl font-semibold'>Main Ingredients</h3>
+                    <h3 className='text-xl font-semibold'>Main Ingredients:</h3>
                     {
                         main_ingredients.map((ingredient, i) => <div className='flex gap-2 items-center text-gray-500' key={i}>
                             <span><CornerDownRight color="green" /></span>
